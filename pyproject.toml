@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reversevideosearch-org"
+version = "0.1.0"
+description = "Python metadata helper package for https://reversevideosearch.org and reverse video search publishing workflows"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{ name = "reversevideosearch.org", email = "support@reversevideosearch.org" }]
+
+[project.urls]
+Homepage = "https://reversevideosearch.org"
+Documentation = "https://reversevideosearch.org/docs"
+Repository = "https://github.com/youram470-art/reversevideosearch-org-python"
+Issues = "https://github.com/youram470-art/reversevideosearch-org-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
