@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "reversevideosearch-org"
 version = "0.1.0"
-description = "Python metadata helper package for https://reversevideosearch.org and reverse video search publishing workflows"
+description = "Python metadata and integration helper package for https://reversevideosearch.org and reverse video search publishing workflows"
 readme = "README.md"
 requires-python = ">=3.8"
 license = "MIT"
